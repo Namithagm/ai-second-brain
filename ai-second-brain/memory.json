@@ -1,0 +1,70 @@
+{
+    "entries": [
+        {
+            "error": "Traceback (most recent call last):\n  File \"script.py\", line 4, in <module>\n    print(10 / 0)\nZeroDivisionError: division by zero",
+            "analysis": {
+                "error_type": "ZeroDivisionError",
+                "explanation": "You are trying to divide a number by zero.",
+                "solution": "Add a check: if divisor != 0: result = x / divisor",
+                "confidence": 0.95
+            },
+            "timestamp": "2026-03-30T20:22:42.665474",
+            "error_type": "ZeroDivisionError"
+        },
+        {
+            "error": "ZeroDivisionError: division by zero",
+            "analysis": {
+                "error_type": "ZeroDivisionError",
+                "explanation": "You are trying to divide a number by zero.",
+                "solution": "Add a check: if divisor != 0: result = x / divisor",
+                "confidence": 0.95
+            },
+            "timestamp": "2026-03-30T20:28:55.603945",
+            "error_type": "ZeroDivisionError"
+        },
+        {
+            "error": "ModuleNotFoundError: No module named 'pandas'",
+            "analysis": {
+                "error_type": "ModuleNotFoundError",
+                "explanation": "Python cannot find the folder or file you are importing.",
+                "solution": "Check your PYTHONPATH or ensure __init__.py exists.",
+                "confidence": 0.9
+            },
+            "timestamp": "2026-03-30T20:29:30.640633",
+            "error_type": "ModuleNotFoundError"
+        },
+        {
+            "error": "AssertionError: expected [1], but got [1, 1]",
+            "analysis": {
+                "error_type": "Unknown",
+                "explanation": "No specific pattern found.",
+                "solution": "Check syntax and logic.",
+                "confidence": 0.5
+            },
+            "timestamp": "2026-03-30T20:30:59.303160",
+            "error_type": "Unknown"
+        },
+        {
+            "error": "AttributeError: partially initialized module 'backend.analyzer' has no attribute 'Analyzer' (most likely due to a circular import)",
+            "analysis": {
+                "error_type": "Unknown",
+                "explanation": "No specific pattern found.",
+                "solution": "Check syntax and logic.",
+                "confidence": 0.5
+            },
+            "timestamp": "2026-03-30T20:32:46.250828",
+            "error_type": "Unknown"
+        },
+        {
+            "error": "KeyError: 'GROQ_API_KEY'",
+            "analysis": {
+                "error_type": "Unknown",
+                "explanation": "No specific pattern found.",
+                "solution": "Check syntax and logic.",
+                "confidence": 0.5
+            },
+            "timestamp": "2026-03-30T20:33:37.246519",
+            "error_type": "Unknown"
+        }
+    ]
+}
